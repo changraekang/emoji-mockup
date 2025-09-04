@@ -1,5 +1,5 @@
-import styled from 'styled-components';
-import Placeholder from './Placeholder.jsx';
+import styled from "styled-components";
+import Placeholder from "./Placeholder.jsx";
 
 const Section = styled.section`
   padding: 2rem 1rem;
@@ -14,7 +14,8 @@ const Title = styled.h3`
 `;
 
 const Grid = styled.div`
-  display: grid;
+  display: flex;
+  justify-content: center;
   gap: 1rem;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   @media (min-width: 1024px) {
@@ -24,10 +25,10 @@ const Grid = styled.div`
 
 export default function CategoryHighlights() {
   const categories = [
-    { title: '감정', labels: ['감정1', '감정2', '감정3'] },
-    { title: '일상', labels: ['일상1', '일상2', '일상3'] },
-    { title: '실패', labels: ['실패1', '실패2', '실패3'] },
-    { title: '파격', labels: ['파격1', '파격2', '파격3'] },
+    { title: "감정", labels: ["감정1", "감정2", "감정3"] },
+    { title: "일상", labels: ["일상1", "일상2", "일상3"] },
+    { title: "실패", labels: ["실패1", "실패2", "실패3"] },
+    { title: "파격", labels: ["파격1", "파격2", "파격3"] },
   ];
 
   return (

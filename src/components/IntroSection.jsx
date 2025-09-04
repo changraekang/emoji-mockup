@@ -1,8 +1,9 @@
-import styled from 'styled-components';
-import Placeholder from './Placeholder.jsx';
+import styled from "styled-components";
+import Placeholder from "./Placeholder.jsx";
 
 const Section = styled.section`
   padding: 2rem 1rem;
+  align-content: center;
 `;
 
 const Description = styled.p`
@@ -11,7 +12,8 @@ const Description = styled.p`
 `;
 
 const Grid = styled.div`
-  display: grid;
+  display: flex;
+  justify-content: center;
   gap: 1rem;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   @media (min-width: 1024px) {
